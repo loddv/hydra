@@ -3058,9 +3058,9 @@
     uint8-util "^2.2.5"
 
 "@tiptap/core@^3.6.7":
-  version "3.6.7"
-  resolved "https://registry.yarnpkg.com/@tiptap/core/-/core-3.6.7.tgz#77ececdbe3379c02c594fda7fe4d3732dd79af28"
-  integrity sha512-Br3huqItnCkxjrt7EiIRMVd+dPfGRvy+ZTekRCofRzNioVtyRWRLH1KYM7cZ2z04wkDKA47E+j9Dr1z1aq474g==
+  version "3.35.1"
+  resolved "https://registry.yarnpkg.com/@tiptap/core/-/core-3.35.1.tgz#c49f1cc24a348aa8ccbaa46e651de524e741f037"
+  integrity sha512-pxyFhv/CesM+Flo8Tz9Ppv5pdOiwfmeDYMVd8JYvEF2zycrA1B7geu4BgFU06Ok+3aQH8g1SmE0mjrS9G9jjaQ==
 
 "@tiptap/extension-blockquote@^3.6.7":
   version "3.6.7"
